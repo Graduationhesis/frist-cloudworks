@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>フォームへ移動中...</title>
+</head>
+<body>
+    <p>アンケートフォームへ移動しています。少々お待ちください...</p>
+
+    <script>
+        // ここに4つのGoogleフォームURLを入力
+        const urls = [
+            "https://forms.gle/4hpGL69eiXixKqex6",
+            "https://forms.gle/hUcyi4YgEPpYNXjf6",
+            "https://forms.gle/zEJUnrUwHw2XdH2c9",
+            "https://forms.gle/2UvxPy73aezBdXqW6"
+        ];
+
+        // 0〜3の乱数を作成
+        const n = Math.floor(Math.random() * urls.length);
+
+        // 指定したURLへリダイレクト
+        window.location.href = urls[n];
+    </script>
+</body>
+</html>
